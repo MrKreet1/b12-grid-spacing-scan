@@ -1,0 +1,10 @@
+! UKS PBE0 D4 def2-TZVPP def2/J RIJCOSX TightSCF Opt Freq XYZFILE
+%pal
+  nprocs 8
+end
+%maxcore 3000
+%scf
+  MaxIter 300
+end
+
+* xyzfile 0 1 b12_ring_singlet_preopt.xyz

@@ -129,7 +129,7 @@
 | Дата и время | Этап | Файл |
 |---|---|---|
 | `2026-03-31 11:25:04` | `preopt` icosahedron singlet | `B12/01_preopt_ico_singlet/b12_ico_singlet_preopt.out` |
-| `2026-03-31 11:26:25` | `preopt` icosahedron triplet | `b12_ico_triplet_preopt.out` |
+| `2026-03-31 11:26:25` | `preopt` icosahedron triplet | `jobs/root_orca/b12_ico_triplet_preopt.out` |
 | `2026-03-31 11:27:49` | `preopt` ring singlet | `B12/03_preopt_ring_singlet/b12_ring_singlet_preopt.out` |
 | `2026-03-31 11:28:28` | `preopt` ring triplet | `B12/04_preopt_ring_triplet/b12_ring_triplet_preopt.out` |
 | `2026-03-31 12:11:41` | `refine` icosahedron singlet | `B12/02_refine_ico_singlet/b12_ico_singlet_refine.out` |
@@ -150,9 +150,6 @@
 b12-grid-spacing-scan/
 ├─ README.md
 ├─ run_preopt_windows.ps1
-├─ b12_icosahedron.xyz
-├─ b12_ring.xyz
-├─ b12_ico_triplet_preopt.out
 ├─ B12/
 │  ├─ 01_preopt_ico_singlet/
 │  ├─ 02_refine_ico_singlet/
@@ -162,6 +159,13 @@ b12-grid-spacing-scan/
 │  ├─ 06_refine_ring_singlet/
 │  ├─ 07_refine_ring_triplet/
 │  └─ 08_grid_spacing_scan_singlet/
+├─ jobs/
+│  └─ root_orca/
+│     ├─ b12_icosahedron.xyz
+│     ├─ b12_ring.xyz
+│     ├─ b12_*_preopt.inp
+│     ├─ b12_*_refine.inp
+│     └─ b12_*_preopt.*
 └─ results/
 ```
 
@@ -179,6 +183,8 @@ orca b12_ring_singlet_refine.inp > b12_ring_singlet_refine.out
 ```powershell
 .\run_preopt_windows.ps1
 ```
+
+Скрипт запускает корневые исторические `preopt`-задачи из папки `jobs/root_orca/`.
 
 ### Автоматический скан стартовых расстояний
 

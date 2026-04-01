@@ -1,0 +1,7 @@
+! r2SCAN-3c TightSCF Opt XYZFILE
+%pal
+  nprocs 1
+end
+%maxcore 3000
+
+* xyzfile 0 1 b12_grid_singlet_3p00A_opt_start.xyz

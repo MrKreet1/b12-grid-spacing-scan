@@ -1,4 +1,12 @@
+<div align="center">
+
 # Кластер B12: поиск устойчивой геометрии в ORCA
+
+![ORCA 6.1.1](https://img.shields.io/badge/ORCA-6.1.1-1f6feb?style=flat-square) ![r2SCAN-3c](https://img.shields.io/badge/r2SCAN--3c-8250df?style=flat-square) ![PBE0-D4/def2-TZVPP](https://img.shields.io/badge/PBE0--D4%2Fdef2--TZVPP-8250df?style=flat-square) ![Python 3](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white)
+
+[Результаты](#результаты) · [Методы](#методы) · [Что в репозитории](#что-в-репозитории) · [Как повторить](#как-повторить)
+
+</div>
 
 Квантово-химические расчёты кластера B12 в ORCA 6.1.1 для дипломной работы. Задача: найти геометрию с наименьшей энергией и проверить по частотам, что это минимум.
 
